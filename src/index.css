@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  body {
+    @apply bg-crypto-dark text-white antialiased;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-crypto-gray rounded-xl shadow-2xl border border-crypto-light backdrop-blur-sm;
+  }
+  
+  .btn-primary {
+    @apply bg-crypto-blue hover:bg-blue-600 text-white font-semibold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105 active:scale-95;
+  }
+  
+  .btn-secondary {
+    @apply bg-crypto-light hover:bg-gray-600 text-white font-semibold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105 active:scale-95;
+  }
+  
+  .loading-spinner {
+    @apply animate-spin rounded-full h-12 w-12 border-4 border-crypto-light border-t-crypto-blue;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-crypto-blue to-crypto-purple bg-clip-text text-transparent;
+  }
+  
+  .glass-effect {
+    @apply bg-white/5 backdrop-blur-md border border-white/10;
+  }
+}
